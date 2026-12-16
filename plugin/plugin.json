@@ -8,5 +8,5 @@
   "license": "MIT",
   "keywords": ["codereview", "code-review", "pr", "adr", "convention"],
   "category": "development",
-  "skills": "skills/"
+  "skills": "./skills/"
 }
